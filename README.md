@@ -6,6 +6,8 @@ Preview a new sleep screen, try it for a few days and switch back. Choose a prin
 
 [**Download the plugin**](https://github.com/sabre-coder/bookplate.koplugin/releases/download/v1.0.0/bookplate.koplugin.zip) · [Release notes](https://github.com/sabre-coder/bookplate.koplugin/releases/tag/v1.0.0) · [Use the prints on their own](#just-the-images)
 
+[Preview a name or inscription](https://sabre-coder.github.io/ink-calendar/#lettering) for free. [How to save a named print](https://github.com/sabre-coder/bookplate.koplugin/blob/main/docs/named-print.md) covers the one-time licence for 3,000 satoshis or 0.001 ETH plus any network fees.
+
 For readers running KOReader. I tested the controls against a simulated interface and checked the [sleep screen code in KOReader v2026.07.1](https://github.com/koreader/koreader/blob/v2026.07.1/frontend/ui/screensaver.lua#L375-L410). Physical reader testing is still outstanding. The plugin has no effect on your stock reader software outside KOReader.
 
 ## Install and try a print
