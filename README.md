@@ -2,6 +2,8 @@
 
 Preview a new sleep screen, try it for a few days and switch back. Choose a print below or use a PNG already on your reader. The picker works offline and is free.
 
+If links don’t open on your reader, search GitHub for **bookplate.koplugin** on a phone or computer. Open the result from **sabre-coder** to use the links below.
+
 <p><img src="prints/lamp.png" width="205" alt="Reading lamp on a pile of books"> <img src="prints/folio.png" width="205" alt="Herbarium with a botanical sprig"> <img src="prints/ridge.png" width="205" alt="Moon above mountains and a lake"></p>
 
 [**Download the plugin**](https://github.com/sabre-coder/bookplate.koplugin/releases/download/v1.0.0/bookplate.koplugin.zip) · [Release notes](https://github.com/sabre-coder/bookplate.koplugin/releases/tag/v1.0.0) · [Use the prints on their own](#just-the-images)
