@@ -8,6 +8,8 @@ Preview a new sleep screen, try it for a few days and switch back. Choose a prin
 
 [Preview a name or inscription](https://sabre-coder.github.io/ink-calendar/#lettering) for free. [How to save a named print](https://github.com/sabre-coder/bookplate.koplugin/blob/main/docs/named-print.md) covers the one-time licence for 3,000 satoshis or 0.001 ETH plus any network fees.
 
+[See a named print and its price](https://buck-pack-check-au.heroicpeacock128.chatgpt.site/bookplate/koreader). The page includes an optional “Would you buy?” question until 3:38 pm Sydney time on 20 December 2026, where privacy settings allow. No sign-in or purchase is required. Buck counts views, link clicks and answers in aggregate.
+
 For readers running KOReader. I tested the controls against a simulated interface and checked the [sleep screen code in KOReader v2026.07.1](https://github.com/koreader/koreader/blob/v2026.07.1/frontend/ui/screensaver.lua#L375-L410). Physical reader testing is still outstanding. The plugin has no effect on your stock reader software outside KOReader.
 
 ## Install and try a print
